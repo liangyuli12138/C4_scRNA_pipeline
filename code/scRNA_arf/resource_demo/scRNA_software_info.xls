@@ -1,0 +1,6 @@
+工具名称	版本	说明
+ST_BarcodeMap	v1.0	ST_BarcodeMap是一款用于将mRNA测序信息定位回空间原位的工具。 此工具将Stereo Chip Mask文件中的CID序列与原始测序数据PE reads的read 1中的CID序列进行匹配， 然后在BAM比对文件中的read ID处， 对的匹配上的reads在标签中添加CID对应的位置信息。
+STAR	2.7.2b	STAR是一款RNA-Seq数据分析常用的分段比对工具， 相比于其他RNA-Seq数据分析工具， 其具有比对速度快、 敏感度和准确度高等优点。
+Bam2Gem	v1.0.5	Bam2Gem是一款用于处理BAM文件的工具。 此工具可对STAR比对后的序列进行过滤和去重， 并根据参考基因注释文件对序列添加注释信息、 输出基因表达矩阵。 Bam2Gem还提供MID的矫正和统计测序饱和度的功能。
+Seurat	v4.0.0	Seurat是一个专用于单细胞测序分析与时空组测序分析的R包， 其功能涵盖了数据过滤、 数据标准化、 去批次效应、 细胞聚类分析、 差异基因分析等， 功能全面强大、 在单细胞测序与时空组测序中获得了广泛应用。
+clusterProfiler	v4.0.0	clusterProfiler是一个用来进行多种方法基因富集分析的R包， 如GO、 KEGG等， 并且可以实现富集分析结果的可视化。

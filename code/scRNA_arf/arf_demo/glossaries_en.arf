@@ -1,0 +1,26 @@
+format = arf1.0
+language = EN
+
+content = Glossaries
+
+%glossary
+
+@glossary
+keyword = "DNB"
+desc = "DNA Nanoball，the products of Rolling-Circle Replication (RCR) with single stranded circular DNA as templates are called DNA nanospheres."
+
+@glossary
+keyword = "TE"
+desc = "Transposable element."
+
+@glossary
+keyword = "SN"
+desc = "Serial Number，the unique number of the STOmics chip."
+
+@glossary
+keyword = "CID"
+desc = "Coordinate ID，synthetic nucleic acid sequences used to identify spatial location information."
+
+@glossary
+keyword = "MID"
+desc = "Molecular ID，used to identify nucleic acid sequences captured from sample tissues. Different mRNA sequences can be derived from the same molecule, using the same MID identifier."

@@ -1,0 +1,26 @@
+format = arf1.0
+language = CN
+
+content = Glossaries
+
+%glossary
+
+@glossary
+keyword = "DNB"
+desc = "DNA Nanoball，以单链环状DNA为模板，经过滚环扩增（Rolling-Circle Replication，RCR）后的产物叫DNA纳米球。"
+
+@glossary
+keyword = "TE"
+desc = "transposable element，转座子"
+
+@glossary
+keyword = "SN"
+desc = "Serial Number，时空芯片的唯一编号"
+
+@glossary
+keyword = "CID"
+desc = "Coordinate ID，用于标识空间位置信息的人工合成核酸序列"
+
+@glossary
+keyword = "MID"
+desc = "Molecular ID，用于标识从样本组织捕获到的核酸序列，不同的mRNA序列片段可以来自相同的分子，使用相同的MID标识"
